@@ -16,15 +16,15 @@ const products = [
 
 /* Figures strip — SAMPLE numbers except the year */
 const stats = [
-  ['50', 'years in the trade', 'Since 1975'],
+  ['60+', 'years in the trade', 'Since 1962'],
   ['800+', 'shades in stock', 'Ready to dispatch'],
   ['1,200+', 'business buyers', 'Weavers, saree houses, traders'],
   ['20+', 'cities served', 'Across India']
 ];
 
-/* Timeline — SAMPLE milestones except 1975 */
+/* Timeline — SAMPLE milestones except 1962 */
 const timeline = [
-  ['1975', 'The shop opens', 'A small zari shop near Senpura Maidan, Chetganj, supplying kasab to local handloom weavers.'],
+  ['1962', 'The shop opens', 'A small zari shop near Senpura Maidan, Chetganj, supplying kasab to local handloom weavers.'],
   ['1992', 'Metallic yarn added', 'The range grows to metallic and lurex yarn as powerloom units spread across Banaras.'],
   ['2008', 'Next generation', 'The family’s next generation joins and starts supplying saree houses beyond Varanasi.'],
   ['2016', 'Ideal Zari range', 'Ideal Zari, Surat becomes our main supplier: their full range under one roof.'],

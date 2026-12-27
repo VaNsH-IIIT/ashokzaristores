@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ashok Zari Stores</title>
-<meta name="description" content="Ashok Zari Stores is a family-run wholesale shop in Varanasi supplying zari, kasab and metallic yarn to the weavers and saree houses of Banaras since 1975.">
+<meta name="description" content="Ashok Zari Stores is a family-run wholesale shop in Varanasi supplying zari, kasab and metallic yarn to the weavers and saree houses of Banaras since 1962.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ashok Zari Stores · Varanasi · Since 1975">
-<meta property="og:description" content="Wholesale zari, kasab and metallic yarn for the weavers and saree houses of Banaras, since 1975.">
+<meta property="og:title" content="Ashok Zari Stores · Varanasi · Since 1962">
+<meta property="og:description" content="Wholesale zari, kasab and metallic yarn for the weavers and saree houses of Banaras, since 1962.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Playfair+Display:ital,wght@0,500;1,500&family=Martel:wght@400;600&display=swap" rel="stylesheet">
@@ -15,17 +15,17 @@
 <link rel="stylesheet" href="css/effects.css">
 <link rel="stylesheet" href="css/lang.css">
 <link rel="stylesheet" href="css/intro.css">
+<link rel="stylesheet" href="css/hero-cover.css">
 <script>/* intro plays once per visit, never with reduced motion */try{var s=sessionStorage;if(s.getItem('azs-intro')||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('no-intro');s.setItem('azs-intro','1')}catch(e){}</script>
 <script src="js/intro.js" defer></script>
 <script src="js/config.js" defer></script>
 <script src="js/main.js" defer></script>
-<script src="js/loom.js" defer></script>
 <script src="js/effects.js" defer></script>
 </head>
 <body>
 <div id="azs-intro" role="presentation" aria-hidden="true">
 <div class="warp"></div>
-<div class="iw"><div class="nm">Ashok Zari Stores</div><div class="gap"></div><div class="since">Since 1975</div></div>
+<div class="iw"><div class="nm">Ashok Zari Stores</div><div class="gap"></div><div class="since">Since 1962</div></div>
 <div class="weft"></div><i class="knot"></i>
 <svg class="shuttle" viewBox="0 0 120 24"><defs><linearGradient id="azs-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C99A5E"/><stop offset=".55" stop-color="#9A6633"/><stop offset="1" stop-color="#6E4420"/></linearGradient></defs>
 <path d="M1 12C18 3.5 38 2 60 2s42 1.5 59 10c-17 8.5-37 10-59 10S18 20.5 1 12Z" fill="url(#azs-wood)"/>
@@ -36,7 +36,7 @@
 
 <header>
 <div class="wrap">
-<a class="logo" href="#top"><span class="en">Ashok Zari Stores</span><small>Varanasi · Since 1975</small></a>
+<a class="logo" href="#top"><span class="en">Ashok Zari Stores</span><small>Varanasi · Since 1962</small></a>
 <nav aria-label="Main"><a href="#about">About</a><a href="#collection">Collection</a><a href="#journey">Journey</a><a href="#enquiry">Enquiry</a><a href="#contact">Contact</a></nav>
 <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
 </div>
@@ -58,14 +58,20 @@
 </div>
 </aside>
 
-<section class="hero" id="top">
-<div class="scene" aria-hidden="true"><svg id="loom"></svg></div>
-<div class="wrap"><div class="txt">
-<svg class="orn" viewBox="0 0 120 16" aria-hidden="true"><path d="M0 8 L48 8 M72 8 L120 8" stroke="#E2C48C"/><path d="M60 1 L67 8 L60 15 L53 8 Z" fill="none" stroke="#E2C48C" stroke-width="1.2"/><circle cx="60" cy="8" r="2" fill="#E2C48C"/></svg>
-<h1><span class="hi" lang="hi">काशी की ज़री</span><span class="en">The zari of Kashi, since 1975</span></h1>
-<p>Kasab, zari and metallic yarn for the weavers and saree houses of Banaras.</p>
+<section class="hero cover" id="top">
+<picture class="cover-bg" aria-hidden="true">
+<source media="(max-aspect-ratio: 4/5)" srcset="assets/img/bg-tall.webp">
+<img src="assets/img/bg-wide.webp" alt="" fetchpriority="high">
+</picture>
+<span class="cover-veil" aria-hidden="true"></span><span class="cover-shine" aria-hidden="true"></span>
+<div class="wrap cover-txt">
+<svg class="orn" viewBox="0 0 120 16" aria-hidden="true"><path d="M0 8 L48 8 M72 8 L120 8" stroke="currentColor"/><path d="M60 1 L67 8 L60 15 L53 8 Z" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="60" cy="8" r="2" fill="currentColor"/></svg>
+<h1 class="cover-name">Ashok Zari Stores</h1>
+<p class="cover-since">Since 1962</p>
+<p class="cover-hi" lang="hi">काशी की ज़री</p>
+<p class="cover-en">Kasab, zari and metallic yarn for the weavers and saree houses of Banaras.</p>
 <a class="btn" href="#contact" data-wa><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20 L5.5 15.5 A8 8 0 1 1 8.5 18.5 Z"/></svg>Talk to us on WhatsApp</a>
-</div></div>
+</div>
 </section>
 
 <section class="wrap about" id="about">
@@ -73,7 +79,7 @@
 <div class="txt">
 <p class="label">About us</p>
 <p class="hi big" lang="hi">बनारस के करघों तक ज़री पहुँचाना — यही हमारा काम है, यही हमारी पहचान।</p>
-<p class="body">We supply weavers, saree manufacturers and traders with ready stock in hundreds of shades, matched lot after lot. A family shop in Chetganj, in the trade since 1975.</p>
+<p class="body">We supply weavers, saree manufacturers and traders with ready stock in hundreds of shades, matched lot after lot. A family shop in Chetganj, three generations in the trade since 1962.</p>
 </div>
 </section>
 <section class="wrap stats" id="stats" aria-label="Ashok Zari Stores in numbers"></section>
@@ -103,7 +109,7 @@
 <section class="wrap promise" id="promise"></section>
 <section class="band" id="journey">
 <div class="wrap journey">
-<p class="label kicker">Our journey since 1975</p>
+<p class="label kicker">Our journey since 1962</p>
 <h2 class="h2"><span class="hi" lang="hi">हमारा सफ़र</span></h2>
 <ol class="tl" id="timeline"></ol>
 </div>
@@ -123,8 +129,8 @@
 <div class="wrap owner">
 <img class="slot" src="assets/img/owner.webp" width="440" height="440" alt="Kumar Kislay, proprietor of Ashok Zari Stores" loading="lazy">
 <div class="txt">
-<p class="hi" lang="hi">“पचास साल से हमारा एक ही वादा है — सही रंग, सही वज़न, सही समय पर।”</p>
-<p class="en">“For fifty years our promise has been the same — the right shade, the right weight, on time.”</p>
+<p class="hi" lang="hi">“तीन पीढ़ियों से हमारा एक ही वादा है — सही रंग, सही वज़न, सही समय पर।”</p>
+<p class="en">“For three generations our promise has been the same — the right shade, the right weight, on time.”</p>
 <p class="who">Kumar Kislay · <span style="color:var(--goldText)">Proprietor</span></p>
 </div>
 </div>
@@ -162,7 +168,7 @@
 <a class="mo" id="cfg-map" href="#contact">Open in Google Maps →</a>
 </div>
 </div>
-<p class="foot">© Ashok Zari Stores, Varanasi · Since 1975</p>
+<p class="foot">© Ashok Zari Stores, Varanasi · Since 1962</p>
 </section>
 <p class="note" id="preview-note">Preview: some photos, figures and dates are samples until the real ones are added.</p>
 

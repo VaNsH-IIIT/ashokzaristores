@@ -1,6 +1,6 @@
 /* Opening intro: warp threads appear, a shuttle crosses the screen and the
    name is woven in behind it; the weft thread then draws in to the ─◇─
-   ornament, "Since 1975" appears, and the screen dissolves into the site.
+   ornament, "Since 1962" appears, and the screen dissolves into the site.
    Tap or Esc skips. */
 (() => {
   const box = document.getElementById('azs-intro');

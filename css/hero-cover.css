@@ -1,0 +1,34 @@
+/* Hero as a cover: zari brocade frames the screen, the shop name sits in the calm maroon centre.
+   Background images are made on the brand maroon (#5A1622), so the veil and the page meet with no seam. */
+:root{
+  --cv-maroon:#5A1622;
+  --cv-veil:rgba(90,22,34,.82);
+  --cv-gold:#E2C48C;
+  --cv-ink:#F7EFE3;
+  --cv-soft:#EFE4D2;
+  --cv-light:rgba(255,238,200,.45);
+}
+.hero.cover{position:relative;overflow:hidden;background:var(--cv-maroon);min-height:calc(100svh - 58px);display:flex;align-items:center;justify-content:center;text-align:center}
+.cover-bg,.cover-bg img{position:absolute;inset:0;width:100%;height:100%}
+.cover-bg img{object-fit:cover;object-position:50% 50%;display:block;transform:scale(1.05);animation:cvSettle 3.2s cubic-bezier(.16,1,.3,1) .1s forwards}
+@keyframes cvSettle{to{transform:none}}
+/* a soft pool of maroon behind the words, so gold letters never sit on gold flowers */
+.cover-veil{position:absolute;inset:0;background:radial-gradient(ellipse 62% 46% at 50% 52%,var(--cv-veil) 0%,rgba(90,22,34,.55) 45%,rgba(90,22,34,0) 75%);pointer-events:none}
+.cover-shine{position:absolute;inset:-20% 0;background:linear-gradient(115deg,rgba(255,238,200,0) 42%,var(--cv-light) 50%,rgba(255,238,200,0) 58%);mix-blend-mode:overlay;transform:translateX(-100%);animation:cvShine 8s ease-in-out 2.4s infinite;pointer-events:none}
+@keyframes cvShine{0%{transform:translateX(-100%)}35%,100%{transform:translateX(100%)}}
+.cover-txt{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;padding-block:56px 64px;max-width:1000px}
+.cover-txt .orn{width:120px;height:16px;color:var(--cv-gold);margin-bottom:18px}
+.cover-name{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:clamp(40px,10.5vw,86px);line-height:1.05;letter-spacing:.01em;color:var(--cv-gold);overflow-wrap:break-word;min-width:0;text-shadow:0 2px 24px rgba(40,6,12,.55)}
+.hero.cover .cover-since{margin-top:12px;font-size:clamp(11px,2.8vw,14px);letter-spacing:.42em;text-transform:uppercase;color:var(--cv-soft);opacity:.85}
+.hero.cover .cover-hi{margin-top:26px;font-family:'Rozha One',serif;font-size:clamp(30px,8vw,48px);line-height:1.2;color:var(--cv-gold)}
+.hero.cover .cover-en{margin-top:10px;max-width:420px;font-size:16px;line-height:1.6;color:var(--cv-soft)}
+.cover-txt .btn{margin-top:26px;background:var(--cv-gold);color:var(--cv-maroon);box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.cover-txt .btn:focus-visible{outline:2px solid var(--cv-ink);outline-offset:3px}
+@media (min-width:900px){
+  .hero.cover{min-height:min(880px,calc(100svh - 64px))}
+  .cover-veil{background:radial-gradient(ellipse 44% 50% at 50% 52%,var(--cv-veil) 0%,rgba(90,22,34,.5) 50%,rgba(90,22,34,0) 78%)}
+}
+@media (prefers-reduced-motion: reduce){
+  .cover-bg img{animation:none;transform:none}
+  .cover-shine{display:none}
+}
