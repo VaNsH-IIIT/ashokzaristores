@@ -1,0 +1,25 @@
+/* Opening intro: a shuttle passes across faint warp threads, weaving the
+   name in; its weft thread then settles into the ─◇─ ornament. */
+#azs-intro{position:fixed;inset:0;z-index:200;background:radial-gradient(ellipse at 50% 45%,#681B29 0%,#5A1622 55%,#45101A 100%);display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:pointer;transition:opacity .6s cubic-bezier(.16,1,.3,1),visibility .6s}
+#azs-intro.out{opacity:0;visibility:hidden;pointer-events:none}
+.no-intro #azs-intro{display:none}
+
+/* warp: fine vertical threads, fading out towards the edges */
+#azs-intro .warp{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(226,196,140,.11) 0 1px,transparent 1px 7px);-webkit-mask-image:radial-gradient(ellipse 70% 38% at 50% 50%,#000 30%,transparent 100%);mask-image:radial-gradient(ellipse 70% 38% at 50% 50%,#000 30%,transparent 100%);opacity:0;transition:opacity .5s ease}
+#azs-intro.show .warp{opacity:1}
+
+#azs-intro .iw{position:relative;text-align:center}
+#azs-intro .nm{--p:-12%;font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:clamp(30px,8.2vw,66px);letter-spacing:.02em;line-height:1.15;white-space:nowrap;
+  color:#E2C48C;background:repeating-linear-gradient(90deg,#EBD19B 0 2px,#D3B172 2px 3.5px);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  -webkit-mask-image:linear-gradient(90deg,#000 calc(var(--p) - 7%),transparent var(--p));mask-image:linear-gradient(90deg,#000 calc(var(--p) - 7%),transparent var(--p))}
+#azs-intro .gap{height:26px}
+#azs-intro .since{font-size:clamp(10px,2.6vw,13px);letter-spacing:.42em;text-transform:uppercase;color:#E9D7B0;opacity:0;transform:translateY(4px);transition:opacity .6s ease,transform .6s ease}
+#azs-intro.tied .since{opacity:.8;transform:none}
+
+/* weft thread trailing the shuttle, later drawn in to the ornament */
+#azs-intro .weft{position:fixed;left:0;top:0;height:1.4px;width:0;background:linear-gradient(90deg,rgba(226,196,140,0),#E2C48C 18%,#F4E2B4 50%,#E2C48C 82%,rgba(226,196,140,0));box-shadow:0 0 6px rgba(244,226,180,.45)}
+#azs-intro.tied .weft{transition:left .6s cubic-bezier(.65,0,.35,1),width .6s cubic-bezier(.65,0,.35,1);background:linear-gradient(90deg,rgba(226,196,140,0),#E2C48C 30%,#E2C48C 70%,rgba(226,196,140,0))}
+#azs-intro .knot{position:fixed;left:0;top:0;width:9px;height:9px;margin:-5px 0 0 -5px;border:1.4px solid #E2C48C;background:#5A1622;transform:rotate(45deg) scale(0);transition:transform .45s cubic-bezier(.2,.9,.3,1.4) .35s}
+#azs-intro.tied .knot{transform:rotate(45deg) scale(1)}
+
+#azs-intro .shuttle{position:fixed;left:0;top:0;width:84px;height:17px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35));will-change:transform}

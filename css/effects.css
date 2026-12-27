@@ -1,0 +1,65 @@
+/* ================= Effects (chosen from the preview: 1–6, 10; the intro lives in intro.css) ================= */
+
+/* Gold thread stitching the page */
+#fx-thread{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:3;overflow:visible}
+#fx-thread path{fill:none;stroke:#C9A55C;stroke-width:1.6;stroke-linecap:round;stroke-opacity:.85}
+#fx-thread .knot{fill:#C9A55C;opacity:0;transition:opacity .6s ease,transform .6s ease;transform-box:fill-box;transform-origin:center;transform:scale(.4)}
+#fx-thread .knot.on{opacity:1;transform:none}
+
+/* Zari shimmer on headings */
+.shine-t{--c:var(--pri);--s:#F0D28F}
+.quote .shine-t,.contact .shine-t{--c:var(--gold);--s:#FFF6DE}
+.shine-t.shine{background:linear-gradient(100deg,var(--c) 40%,var(--s) 50%,var(--c) 60%) 100% 0/260% 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;animation:zshine 2.2s ease .15s forwards}
+@keyframes zshine{to{background-position:0 0}}
+
+/* Woven border strips between sections */
+.weave{display:flex;height:22px;overflow:hidden;position:relative;background:#4A111B}
+.weave i{flex:1;height:100%;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='22'%3E%3Crect width='40' height='22' fill='%235A1622'/%3E%3Cpath d='M0 3h40M0 19h40' stroke='%23E2C48C' stroke-width='1.2'/%3E%3Cpath d='M20 6l5 5-5 5-5-5z' fill='none' stroke='%23E2C48C' stroke-width='1.1'/%3E%3Ccircle cx='20' cy='11' r='1.4' fill='%23E2C48C'/%3E%3Ccircle cx='0' cy='11' r='1' fill='%23E2C48C'/%3E%3Ccircle cx='40' cy='11' r='1' fill='%23E2C48C'/%3E%3C/svg%3E");background-size:40px 22px;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.weave i:first-child{background-position:right center}
+.weave.armed i:first-child{transform:translateX(-101%)}
+.weave.armed i:last-child{transform:translateX(101%)}
+.weave.armed.in i{transform:none}
+
+/* Product cards: unwinding underline, settling photo, tilt + sheen */
+.card .pic{position:relative;overflow:hidden}
+.card .pic img{transition:transform 1.4s ease}
+.card.armed .pic img{transform:scale(1.07)}
+.card.armed.in .pic img{transform:none}
+.card .nm::after{content:"";display:block;height:1.5px;margin-top:10px;width:70%;background:linear-gradient(90deg,var(--goldText),rgba(124,94,46,0));transform:scaleX(0);transform-origin:left;transition:transform 1.2s ease .25s}
+.card.in .nm::after{transform:scaleX(1)}
+.card{transition:transform .35s ease,box-shadow .35s ease}
+.card.tilt{box-shadow:0 18px 40px rgba(90,22,34,.14)}
+.card .sheen{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,240,205,.55),rgba(255,240,205,0) 45%);mix-blend-mode:soft-light}
+.card.tilt .sheen{opacity:1}
+
+/* Figures: count up + thread winding under the number */
+.spool{display:block;height:6px;width:64%;margin:8px auto 6px;border-radius:3px;background:repeating-linear-gradient(115deg,#C9A55C 0 2px,#EAD6AE 2px 4px);transform-origin:left;transform:scaleX(var(--p,1))}
+
+/* Timeline thread */
+.tl-fill{position:absolute;left:46px;top:8px;width:2px;margin-left:-.5px;background:linear-gradient(#E2C48C,#B8924A);border-radius:1px;height:0}
+.tl li .yr{transition:color .5s ease}
+.tl li.lit .yr{color:var(--goldText)}
+.tl li .yr::after{content:"";display:block;width:8px;height:8px;margin:6px auto 0;border:1.5px solid var(--goldText);transform:rotate(45deg) scale(0);transition:transform .5s ease}
+.tl li.lit .yr::after{transform:rotate(45deg) scale(1);background:var(--gold)}
+
+/* Small touches: ripple, form underline, photos rise, header shrinks */
+.btn,#enq button,.arrows button{position:relative;overflow:hidden}
+.ripple{position:absolute;border-radius:50%;pointer-events:none;background:rgba(240,210,143,.55);transform:scale(0);animation:rip .65s ease-out forwards}
+@keyframes rip{to{transform:scale(1);opacity:0}}
+#enq input,#enq select,#enq textarea{background-image:linear-gradient(var(--goldText),var(--goldText));background-repeat:no-repeat;background-position:0 100%;background-size:0 2px;transition:background-size .5s ease,border-color .3s}
+#enq input:focus,#enq select:focus,#enq textarea:focus{background-size:100% 2px}
+.scroll-row figure.rise{animation:rise .9s ease both}
+@keyframes rise{from{transform:translateX(36px);opacity:.25}}
+header .wrap,.logo .en{transition:padding .3s ease,font-size .3s ease}
+header{transition:border-color .3s ease}
+.scrolled header .wrap{padding-block:6px}
+.scrolled .logo .en{font-size:19px}
+.scrolled header{border-bottom-color:rgba(226,196,140,.45)}
+
+@media (prefers-reduced-motion: reduce){
+  .shine-t.shine{animation:none;background:none;color:var(--c)}
+  .weave.armed i,.card.armed .pic img{transform:none !important;transition:none}
+  .scroll-row figure.rise,.ripple{animation:none}
+  .card,.card .pic img,.spool,.tl-fill,.card .nm::after{transition:none}
+  .card .nm::after{transform:none}
+}
